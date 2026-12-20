@@ -1,0 +1,628 @@
+split,name,method,group,psnr,cnr
+train,case_27_slice_399,Original,-,,1.936365310868991
+train,case_27_slice_399,Bilateral (d=13),Edge-preserving,32.5964386440359,2.7633735959306023
+train,case_27_slice_399,Median (k=9),Smoothing,19.381936495353706,2.551515328740739
+train,case_27_slice_399,Average (k=7),Smoothing,21.117376337041964,2.1419799878290005
+train,case_27_slice_399,Gamma (gamma=0.5),Intensity transform,19.285105764796118,2.0076919507775415
+train,case_27_slice_399,Unsharp masking (k=0.5),Sharpening,30.708134519429994,1.5956433895703481
+train,case_27_slice_399,Laplacian (c=0.25),Sharpening,24.236116855861493,0.9823189660150103
+train,case_27_slice_399,HE,Histogram,22.182828619399466,2.0969948680238333
+train,case_27_slice_399,CLAHE (clip_limit=1.0),Histogram,28.164361360450595,1.6039629836082292
+train,case_27_slice_399,Gaussian LPF (D0=80),Frequency low pass,22.13930606901245,2.2365157917063914
+train,case_27_slice_399,Gaussian HPF (D0=15),Freq. high pass (HFE),27.43822323293863,1.7894790331872477
+train,case_27_slice_411,Original,-,,2.0409653023532184
+train,case_27_slice_411,Bilateral (d=13),Edge-preserving,32.6301252756091,2.848748803105017
+train,case_27_slice_411,Median (k=9),Smoothing,19.25612968572346,2.715757094798902
+train,case_27_slice_411,Average (k=7),Smoothing,20.96483966203735,2.170592166640156
+train,case_27_slice_411,Gamma (gamma=0.5),Intensity transform,19.22376553892184,2.0879684827317635
+train,case_27_slice_411,Unsharp masking (k=0.5),Sharpening,30.544420432107295,1.6650526004921855
+train,case_27_slice_411,Laplacian (c=0.25),Sharpening,24.19317786541479,1.060913693252041
+train,case_27_slice_411,HE,Histogram,23.074323064303442,2.2385687091149418
+train,case_27_slice_411,CLAHE (clip_limit=1.0),Histogram,28.13446265060933,1.8433096150698243
+train,case_27_slice_411,Gaussian LPF (D0=80),Frequency low pass,21.977393433726892,2.265295048312977
+train,case_27_slice_411,Gaussian HPF (D0=15),Freq. high pass (HFE),27.443688215983407,1.8060249126374277
+train,case_27_slice_414,Original,-,,1.7597930179451287
+train,case_27_slice_414,Bilateral (d=13),Edge-preserving,32.64744297908385,2.2529671269200713
+train,case_27_slice_414,Median (k=9),Smoothing,19.22269624854261,2.5182949436993147
+train,case_27_slice_414,Average (k=7),Smoothing,20.887086038159577,2.102774060253349
+train,case_27_slice_414,Gamma (gamma=0.5),Intensity transform,19.201934817706324,1.6749466642398236
+train,case_27_slice_414,Unsharp masking (k=0.5),Sharpening,30.407414662021502,1.450973463924807
+train,case_27_slice_414,Laplacian (c=0.25),Sharpening,24.07157574885651,0.9876811845321918
+train,case_27_slice_414,HE,Histogram,23.45315763247452,1.9568616138057302
+train,case_27_slice_414,CLAHE (clip_limit=1.0),Histogram,28.331971905374846,1.7054381757121366
+train,case_27_slice_414,Gaussian LPF (D0=80),Frequency low pass,21.88919760385819,2.151645575881216
+train,case_27_slice_414,Gaussian HPF (D0=15),Freq. high pass (HFE),27.287827436831403,1.6075688857993282
+train,case_27_slice_419,Original,-,,1.6833650058109788
+train,case_27_slice_419,Bilateral (d=13),Edge-preserving,32.4617934746512,2.2729096581832393
+train,case_27_slice_419,Median (k=9),Smoothing,19.324387181502154,2.5068156563180897
+train,case_27_slice_419,Average (k=7),Smoothing,20.954112892331214,2.1332772152154353
+train,case_27_slice_419,Gamma (gamma=0.5),Intensity transform,19.146057775353576,1.650146844690198
+train,case_27_slice_419,Unsharp masking (k=0.5),Sharpening,30.408669073634545,1.3595433086849587
+train,case_27_slice_419,Laplacian (c=0.25),Sharpening,23.874390935516338,0.899810165901127
+train,case_27_slice_419,HE,Histogram,24.13544992736679,1.830477596590149
+train,case_27_slice_419,CLAHE (clip_limit=1.0),Histogram,28.26981940066581,1.5858946338244448
+train,case_27_slice_419,Gaussian LPF (D0=80),Frequency low pass,21.956796546273036,2.1793426929553488
+train,case_27_slice_419,Gaussian HPF (D0=15),Freq. high pass (HFE),27.332774545663096,1.5372972980226067
+train,case_27_slice_430,Original,-,,1.7822218226559745
+train,case_27_slice_430,Bilateral (d=13),Edge-preserving,32.45329448859719,2.508445071115638
+train,case_27_slice_430,Median (k=9),Smoothing,19.280211236508432,2.900106271421914
+train,case_27_slice_430,Average (k=7),Smoothing,21.01170122916342,2.2860069169150425
+train,case_27_slice_430,Gamma (gamma=0.5),Intensity transform,19.08206805697328,1.7622613871292225
+train,case_27_slice_430,Unsharp masking (k=0.5),Sharpening,30.687144591298626,1.4126465641435737
+train,case_27_slice_430,Laplacian (c=0.25),Sharpening,24.056463129632064,0.9283855010703838
+train,case_27_slice_430,HE,Histogram,24.964044816199408,1.8626852256650692
+train,case_27_slice_430,CLAHE (clip_limit=1.0),Histogram,28.115952674070734,1.557630060533947
+train,case_27_slice_430,Gaussian LPF (D0=80),Frequency low pass,22.038407569440466,2.359024924832923
+train,case_27_slice_430,Gaussian HPF (D0=15),Freq. high pass (HFE),27.620644015843276,1.4879011060556546
+train,case_27_slice_433,Original,-,,1.7396094555398218
+train,case_27_slice_433,Bilateral (d=13),Edge-preserving,32.453817147268936,2.439681205392495
+train,case_27_slice_433,Median (k=9),Smoothing,19.233093599221764,2.787412685728379
+train,case_27_slice_433,Average (k=7),Smoothing,20.980821504321,2.2805029018570355
+train,case_27_slice_433,Gamma (gamma=0.5),Intensity transform,19.116199504109726,1.6547985785782853
+train,case_27_slice_433,Unsharp masking (k=0.5),Sharpening,30.725023233951077,1.3816666629677143
+train,case_27_slice_433,Laplacian (c=0.25),Sharpening,24.045555233241323,0.9078107288646494
+train,case_27_slice_433,HE,Histogram,25.445981187048403,1.8072742348638167
+train,case_27_slice_433,CLAHE (clip_limit=1.0),Histogram,28.29094998316217,1.4805516379192918
+train,case_27_slice_433,Gaussian LPF (D0=80),Frequency low pass,22.00945555405204,2.3451928642227133
+train,case_27_slice_433,Gaussian HPF (D0=15),Freq. high pass (HFE),27.69692131123408,1.430626206824653
+train,case_110_slice_408,Original,-,,1.558812088951329
+train,case_110_slice_408,Bilateral (d=13),Edge-preserving,31.4037013138367,2.7874552524812763
+train,case_110_slice_408,Median (k=9),Smoothing,22.111099815107305,2.856388608024135
+train,case_110_slice_408,Average (k=7),Smoothing,22.41505302805281,2.228467231504493
+train,case_110_slice_408,Gamma (gamma=0.5),Intensity transform,18.80342038001153,1.6382514222744597
+train,case_110_slice_408,Unsharp masking (k=0.5),Sharpening,30.002439839694933,1.212029174737936
+train,case_110_slice_408,Laplacian (c=0.25),Sharpening,22.619179843276743,0.7401094287806329
+train,case_110_slice_408,HE,Histogram,25.530837129576057,1.6363208265397695
+train,case_110_slice_408,CLAHE (clip_limit=1.0),Histogram,28.82143783305728,1.675453897692696
+train,case_110_slice_408,Gaussian LPF (D0=80),Frequency low pass,23.194700848450672,2.3119697788100333
+train,case_110_slice_408,Gaussian HPF (D0=15),Freq. high pass (HFE),26.81474820635369,1.3818051476893178
+train,case_110_slice_412,Original,-,,1.547836988259012
+train,case_110_slice_412,Bilateral (d=13),Edge-preserving,31.338523611926167,2.5149784966461093
+train,case_110_slice_412,Median (k=9),Smoothing,22.014152722168493,2.7115653385362224
+train,case_110_slice_412,Average (k=7),Smoothing,22.36919087990408,2.1544842969660025
+train,case_110_slice_412,Gamma (gamma=0.5),Intensity transform,18.78694036587673,1.597528827278862
+train,case_110_slice_412,Unsharp masking (k=0.5),Sharpening,30.061899325327662,1.2359599260389147
+train,case_110_slice_412,Laplacian (c=0.25),Sharpening,22.558411868090154,0.7687317508771592
+train,case_110_slice_412,HE,Histogram,25.892262051171627,1.6033067664802492
+train,case_110_slice_412,CLAHE (clip_limit=1.0),Histogram,28.908785502057476,1.801883606980455
+train,case_110_slice_412,Gaussian LPF (D0=80),Frequency low pass,23.15345468988841,2.2244571418255332
+train,case_110_slice_412,Gaussian HPF (D0=15),Freq. high pass (HFE),26.874629194840804,1.496182341367413
+train,case_110_slice_415,Original,-,,1.4887168639983055
+train,case_110_slice_415,Bilateral (d=13),Edge-preserving,31.340985193703126,2.385215611412016
+train,case_110_slice_415,Median (k=9),Smoothing,22.033359991938223,2.6113628842438357
+train,case_110_slice_415,Average (k=7),Smoothing,22.41404500012465,2.0830033708039046
+train,case_110_slice_415,Gamma (gamma=0.5),Intensity transform,18.78845890903043,1.5432335732241858
+train,case_110_slice_415,Unsharp masking (k=0.5),Sharpening,30.111012222996866,1.1811444688984443
+train,case_110_slice_415,Laplacian (c=0.25),Sharpening,22.572447394836566,0.7325148896747654
+train,case_110_slice_415,HE,Histogram,26.317094953492543,1.5127214503465107
+train,case_110_slice_415,CLAHE (clip_limit=1.0),Histogram,28.91136428877912,1.8330168984317254
+train,case_110_slice_415,Gaussian LPF (D0=80),Frequency low pass,23.20285038675207,2.136945574049147
+train,case_110_slice_415,Gaussian HPF (D0=15),Freq. high pass (HFE),26.897046658266106,1.475299771951973
+train,case_110_slice_459,Original,-,,1.8979567732564182
+train,case_110_slice_459,Bilateral (d=13),Edge-preserving,31.44616500856198,3.230145570629073
+train,case_110_slice_459,Median (k=9),Smoothing,22.187684314912154,3.288063316316784
+train,case_110_slice_459,Average (k=7),Smoothing,22.1721009996083,2.8453727061333494
+train,case_110_slice_459,Gamma (gamma=0.5),Intensity transform,19.50450711713918,2.0501790314593484
+train,case_110_slice_459,Unsharp masking (k=0.5),Sharpening,30.335691293302098,1.4931736268607128
+train,case_110_slice_459,Laplacian (c=0.25),Sharpening,22.6956230627042,0.9505987860673848
+train,case_110_slice_459,HE,Histogram,27.986453830120624,1.7092992828657474
+train,case_110_slice_459,CLAHE (clip_limit=1.0),Histogram,30.15582390865527,1.3898531896586883
+train,case_110_slice_459,Gaussian LPF (D0=80),Frequency low pass,22.97643227112657,2.895267956317083
+train,case_110_slice_459,Gaussian HPF (D0=15),Freq. high pass (HFE),27.366874126038784,1.7473448656191979
+train,case_110_slice_464,Original,-,,1.4812729152915742
+train,case_110_slice_464,Bilateral (d=13),Edge-preserving,31.456608639580146,2.467346982230964
+train,case_110_slice_464,Median (k=9),Smoothing,22.280563035731088,2.592906006453164
+train,case_110_slice_464,Average (k=7),Smoothing,22.248255976074955,2.1971380897236354
+train,case_110_slice_464,Gamma (gamma=0.5),Intensity transform,19.614151860819195,1.5673887931186554
+train,case_110_slice_464,Unsharp masking (k=0.5),Sharpening,30.429334408197807,1.1787311732156835
+train,case_110_slice_464,Laplacian (c=0.25),Sharpening,22.61563369359368,0.731327794787553
+train,case_110_slice_464,HE,Histogram,27.477696080064145,1.3975537992794302
+train,case_110_slice_464,CLAHE (clip_limit=1.0),Histogram,30.03416812970531,1.05622937830228
+train,case_110_slice_464,Gaussian LPF (D0=80),Frequency low pass,23.04356391447399,2.2339907913060406
+train,case_110_slice_464,Gaussian HPF (D0=15),Freq. high pass (HFE),27.399946181792977,1.3899496201898975
+train,case_110_slice_488,Original,-,,1.4179873007199577
+train,case_110_slice_488,Bilateral (d=13),Edge-preserving,31.794355216151615,2.509152566228692
+train,case_110_slice_488,Median (k=9),Smoothing,22.428285815055805,2.641163405040235
+train,case_110_slice_488,Average (k=7),Smoothing,22.41114527609636,2.2741776051005744
+train,case_110_slice_488,Gamma (gamma=0.5),Intensity transform,19.82419013830143,1.468725817091391
+train,case_110_slice_488,Unsharp masking (k=0.5),Sharpening,30.948334987280653,1.070416297772804
+train,case_110_slice_488,Laplacian (c=0.25),Sharpening,22.94334328868013,0.6666655847435385
+train,case_110_slice_488,HE,Histogram,27.015747673066308,1.4180950887066255
+train,case_110_slice_488,CLAHE (clip_limit=1.0),Histogram,30.214030031367912,0.9026578883397118
+train,case_110_slice_488,Gaussian LPF (D0=80),Frequency low pass,23.224261577240576,2.309267893783436
+train,case_110_slice_488,Gaussian HPF (D0=15),Freq. high pass (HFE),28.017515015941147,1.1007058786392843
+train,case_04_slice_499,Original,-,,1.447695817474693
+train,case_04_slice_499,Bilateral (d=13),Edge-preserving,29.760045553332226,2.087075848367728
+train,case_04_slice_499,Median (k=9),Smoothing,19.20156869088818,2.833059298487675
+train,case_04_slice_499,Average (k=7),Smoothing,20.27353994713163,2.692076343940446
+train,case_04_slice_499,Gamma (gamma=0.5),Intensity transform,19.132330348856133,1.4588416364619496
+train,case_04_slice_499,Unsharp masking (k=0.5),Sharpening,28.253977133089066,1.0839693651317557
+train,case_04_slice_499,Laplacian (c=0.25),Sharpening,18.683735891215846,0.5401741692951755
+train,case_04_slice_499,HE,Histogram,32.145924139953536,1.4915727578322406
+train,case_04_slice_499,CLAHE (clip_limit=1.0),Histogram,28.92238612500904,1.0332460531551695
+train,case_04_slice_499,Gaussian LPF (D0=80),Frequency low pass,20.929686121454942,2.7398785909038734
+train,case_04_slice_499,Gaussian HPF (D0=15),Freq. high pass (HFE),26.53682044094584,1.1571475745008324
+train,case_04_slice_508,Original,-,,1.4391255136155385
+train,case_04_slice_508,Bilateral (d=13),Edge-preserving,29.801646504119624,2.0844289727732854
+train,case_04_slice_508,Median (k=9),Smoothing,19.40668879799943,2.678097393129448
+train,case_04_slice_508,Average (k=7),Smoothing,20.4343576535928,2.6800106497342115
+train,case_04_slice_508,Gamma (gamma=0.5),Intensity transform,19.200130071164928,1.3851922542675508
+train,case_04_slice_508,Unsharp masking (k=0.5),Sharpening,28.470853202781534,1.076681379948934
+train,case_04_slice_508,Laplacian (c=0.25),Sharpening,18.88460988469625,0.5354516875884209
+train,case_04_slice_508,HE,Histogram,32.3012714233848,1.486750979498853
+train,case_04_slice_508,CLAHE (clip_limit=1.0),Histogram,28.68945829764678,0.9731904384633207
+train,case_04_slice_508,Gaussian LPF (D0=80),Frequency low pass,21.11680354397538,2.7197280435346123
+train,case_04_slice_508,Gaussian HPF (D0=15),Freq. high pass (HFE),26.71526652323038,1.149935322154791
+train,case_04_slice_517,Original,-,,1.5601686292317625
+train,case_04_slice_517,Bilateral (d=13),Edge-preserving,29.862038860598275,2.2554000034424733
+train,case_04_slice_517,Median (k=9),Smoothing,19.494314503246713,2.8013486964481578
+train,case_04_slice_517,Average (k=7),Smoothing,20.623992413701366,2.743465655156562
+train,case_04_slice_517,Gamma (gamma=0.5),Intensity transform,19.31382954771707,1.5100260190084427
+train,case_04_slice_517,Unsharp masking (k=0.5),Sharpening,28.793830470506293,1.1733775516790632
+train,case_04_slice_517,Laplacian (c=0.25),Sharpening,19.296268103473167,0.5978331458298095
+train,case_04_slice_517,HE,Histogram,33.41498622336597,1.572148711369846
+train,case_04_slice_517,CLAHE (clip_limit=1.0),Histogram,28.678083666882628,1.0380756877119897
+train,case_04_slice_517,Gaussian LPF (D0=80),Frequency low pass,21.31064223289288,2.7840108037796383
+train,case_04_slice_517,Gaussian HPF (D0=15),Freq. high pass (HFE),26.899173823894603,1.2093178338876047
+train,case_04_slice_527,Original,-,,1.8071318804166558
+train,case_04_slice_527,Bilateral (d=13),Edge-preserving,30.07976452517962,2.6931525226082433
+train,case_04_slice_527,Median (k=9),Smoothing,19.684076008707265,3.258715453774606
+train,case_04_slice_527,Average (k=7),Smoothing,20.86325271654285,3.0975662806904696
+train,case_04_slice_527,Gamma (gamma=0.5),Intensity transform,19.501146123382274,1.7885867818384713
+train,case_04_slice_527,Unsharp masking (k=0.5),Sharpening,29.16832217723828,1.3535884406323913
+train,case_04_slice_527,Laplacian (c=0.25),Sharpening,19.721898851781145,0.6906801206686272
+train,case_04_slice_527,HE,Histogram,33.789074672845956,1.7545141931898687
+train,case_04_slice_527,CLAHE (clip_limit=1.0),Histogram,29.094540786608043,1.2086998317564366
+train,case_04_slice_527,Gaussian LPF (D0=80),Frequency low pass,21.584668092030665,3.154579361131906
+train,case_04_slice_527,Gaussian HPF (D0=15),Freq. high pass (HFE),27.05036848055475,1.3738524634884102
+train,case_04_slice_536,Original,-,,1.727763454102644
+train,case_04_slice_536,Bilateral (d=13),Edge-preserving,30.30183090535878,2.462412229943612
+train,case_04_slice_536,Median (k=9),Smoothing,19.845241090608752,2.8315537638354975
+train,case_04_slice_536,Average (k=7),Smoothing,21.009274272897322,2.781102847927411
+train,case_04_slice_536,Gamma (gamma=0.5),Intensity transform,19.636946518363857,1.608554239704863
+train,case_04_slice_536,Unsharp masking (k=0.5),Sharpening,29.34147288867719,1.3211504963392506
+train,case_04_slice_536,Laplacian (c=0.25),Sharpening,20.118481023073606,0.6815187294577886
+train,case_04_slice_536,HE,Histogram,33.83411638416018,1.695297607556403
+train,case_04_slice_536,CLAHE (clip_limit=1.0),Histogram,28.966135605170848,1.2217674951835589
+train,case_04_slice_536,Gaussian LPF (D0=80),Frequency low pass,21.744398600319318,2.817693601261869
+train,case_04_slice_536,Gaussian HPF (D0=15),Freq. high pass (HFE),27.069128396886818,1.3484940024976566
+train,case_04_slice_545,Original,-,,1.855463702804288
+train,case_04_slice_545,Bilateral (d=13),Edge-preserving,30.6353793449524,2.6490246928626915
+train,case_04_slice_545,Median (k=9),Smoothing,20.03488982546761,2.897410046996209
+train,case_04_slice_545,Average (k=7),Smoothing,21.25965132608117,2.8848073007579815
+train,case_04_slice_545,Gamma (gamma=0.5),Intensity transform,19.845174880975772,1.6837519455451468
+train,case_04_slice_545,Unsharp masking (k=0.5),Sharpening,29.734404471970034,1.4294231256581769
+train,case_04_slice_545,Laplacian (c=0.25),Sharpening,20.64232444460455,0.7446813393024976
+train,case_04_slice_545,HE,Histogram,33.48681967760448,1.8177932682661027
+train,case_04_slice_545,CLAHE (clip_limit=1.0),Histogram,29.087023775286323,1.3861924686034386
+train,case_04_slice_545,Gaussian LPF (D0=80),Frequency low pass,22.035551478677718,2.9206867008806414
+train,case_04_slice_545,Gaussian HPF (D0=15),Freq. high pass (HFE),27.297011473262923,1.4423636987715496
+train,case_26_slice_311,Original,-,,1.9256720566298666
+train,case_26_slice_311,Bilateral (d=13),Edge-preserving,33.521407070300015,3.143314083430668
+train,case_26_slice_311,Median (k=9),Smoothing,20.357272499938766,4.040208609659661
+train,case_26_slice_311,Average (k=7),Smoothing,21.846043399061237,3.0125796872033637
+train,case_26_slice_311,Gamma (gamma=0.5),Intensity transform,20.079352689299512,1.961580641605392
+train,case_26_slice_311,Unsharp masking (k=0.5),Sharpening,31.469693769865646,1.390992491516479
+train,case_26_slice_311,Laplacian (c=0.25),Sharpening,24.74544056520059,0.8813415955679534
+train,case_26_slice_311,HE,Histogram,21.251253226425334,2.3623239084422147
+train,case_26_slice_311,CLAHE (clip_limit=1.0),Histogram,28.56747695051654,0.9710677768532332
+train,case_26_slice_311,Gaussian LPF (D0=80),Frequency low pass,22.742519761354217,3.1387615909537434
+train,case_26_slice_311,Gaussian HPF (D0=15),Freq. high pass (HFE),28.71027172162524,1.2255236508648062
+train,case_26_slice_315,Original,-,,2.1153002998188954
+train,case_26_slice_315,Bilateral (d=13),Edge-preserving,33.49798812006709,3.6287658738424122
+train,case_26_slice_315,Median (k=9),Smoothing,20.388540807100597,3.9030756078527125
+train,case_26_slice_315,Average (k=7),Smoothing,21.848771458809605,2.910998021757811
+train,case_26_slice_315,Gamma (gamma=0.5),Intensity transform,20.13315574272476,2.186355196200807
+train,case_26_slice_315,Unsharp masking (k=0.5),Sharpening,31.48206250898351,1.5551335494509813
+train,case_26_slice_315,Laplacian (c=0.25),Sharpening,24.745718590550286,0.9435898909621626
+train,case_26_slice_315,HE,Histogram,21.784630662302327,2.4701563364112205
+train,case_26_slice_315,CLAHE (clip_limit=1.0),Histogram,28.90407908696333,1.1924121206118157
+train,case_26_slice_315,Gaussian LPF (D0=80),Frequency low pass,22.739895435330336,3.0374539186853804
+train,case_26_slice_315,Gaussian HPF (D0=15),Freq. high pass (HFE),28.678886158295963,1.4241305400964224
+train,case_26_slice_319,Original,-,,2.151634973309818
+train,case_26_slice_319,Bilateral (d=13),Edge-preserving,33.485493785312,3.8311801809278103
+train,case_26_slice_319,Median (k=9),Smoothing,20.268394541426055,4.3914819987333855
+train,case_26_slice_319,Average (k=7),Smoothing,21.739893650333833,3.008924185402317
+train,case_26_slice_319,Gamma (gamma=0.5),Intensity transform,20.139928793019763,2.208286602068339
+train,case_26_slice_319,Unsharp masking (k=0.5),Sharpening,31.374236185676555,1.5823757402417713
+train,case_26_slice_319,Laplacian (c=0.25),Sharpening,24.728787065941226,0.9486480938395744
+train,case_26_slice_319,HE,Histogram,22.066840979973186,2.477816115846615
+train,case_26_slice_319,CLAHE (clip_limit=1.0),Histogram,28.94451187220493,1.2507323774449985
+train,case_26_slice_319,Gaussian LPF (D0=80),Frequency low pass,22.631717849910796,3.1607757810893795
+train,case_26_slice_319,Gaussian HPF (D0=15),Freq. high pass (HFE),28.58913458842895,1.4895947528574593
+train,case_26_slice_322,Original,-,,2.483414793937149
+train,case_26_slice_322,Bilateral (d=13),Edge-preserving,33.47550178715291,4.592363564491154
+train,case_26_slice_322,Median (k=9),Smoothing,20.293238933053118,4.863770868966508
+train,case_26_slice_322,Average (k=7),Smoothing,21.711604330622677,3.660305937990661
+train,case_26_slice_322,Gamma (gamma=0.5),Intensity transform,20.116018989348127,2.639420890099583
+train,case_26_slice_322,Unsharp masking (k=0.5),Sharpening,31.201445398978755,1.836082991246492
+train,case_26_slice_322,Laplacian (c=0.25),Sharpening,24.557973264215782,1.053219498052271
+train,case_26_slice_322,HE,Histogram,21.910952247295864,2.7472978812548234
+train,case_26_slice_322,CLAHE (clip_limit=1.0),Histogram,28.88960758950557,1.4541656388716844
+train,case_26_slice_322,Gaussian LPF (D0=80),Frequency low pass,22.599622653798164,3.836376184265312
+train,case_26_slice_322,Gaussian HPF (D0=15),Freq. high pass (HFE),28.46767278355852,1.7788466404907342
+train,case_26_slice_326,Original,-,,2.2847665015025735
+train,case_26_slice_326,Bilateral (d=13),Edge-preserving,33.409747409555536,4.2283128627836035
+train,case_26_slice_326,Median (k=9),Smoothing,20.347971548926168,4.300706997701648
+train,case_26_slice_326,Average (k=7),Smoothing,21.747750710675678,3.2866122449465567
+train,case_26_slice_326,Gamma (gamma=0.5),Intensity transform,20.095242763688415,2.4372626680358613
+train,case_26_slice_326,Unsharp masking (k=0.5),Sharpening,31.151595531360563,1.7058198910347617
+train,case_26_slice_326,Laplacian (c=0.25),Sharpening,24.396835799214625,0.9663517105128486
+train,case_26_slice_326,HE,Histogram,22.101607133453104,2.5409618210056704
+train,case_26_slice_326,CLAHE (clip_limit=1.0),Histogram,29.03077411271004,1.4317677506485875
+train,case_26_slice_326,Gaussian LPF (D0=80),Frequency low pass,22.62734150627422,3.474130726571792
+train,case_26_slice_326,Gaussian HPF (D0=15),Freq. high pass (HFE),28.484565600643144,1.6969341803646558
+train,case_26_slice_330,Original,-,,1.9807392296326576
+train,case_26_slice_330,Bilateral (d=13),Edge-preserving,33.39145727353672,3.319039403805738
+train,case_26_slice_330,Median (k=9),Smoothing,20.193688098507497,3.8899115119662793
+train,case_26_slice_330,Average (k=7),Smoothing,21.593080329377372,2.8729654690062545
+train,case_26_slice_330,Gamma (gamma=0.5),Intensity transform,20.068664491170175,2.0182607546089915
+train,case_26_slice_330,Unsharp masking (k=0.5),Sharpening,31.189407270964885,1.4910813930476723
+train,case_26_slice_330,Laplacian (c=0.25),Sharpening,24.412590359316532,0.8825843925424461
+train,case_26_slice_330,HE,Histogram,22.40658875023433,2.2089408805374084
+train,case_26_slice_330,CLAHE (clip_limit=1.0),Histogram,28.89789711941399,1.3878928896783698
+train,case_26_slice_330,Gaussian LPF (D0=80),Frequency low pass,22.487484379108515,3.044521770011479
+train,case_26_slice_330,Gaussian HPF (D0=15),Freq. high pass (HFE),28.509304951916576,1.4944754865209382
+train,case_109_slice_441,Original,-,,2.662170136823489
+train,case_109_slice_441,Bilateral (d=13),Edge-preserving,30.975932910610325,5.143616481698606
+train,case_109_slice_441,Median (k=9),Smoothing,21.054268379198984,5.684662968581927
+train,case_109_slice_441,Average (k=7),Smoothing,21.0210003378587,5.242137778004727
+train,case_109_slice_441,Gamma (gamma=0.5),Intensity transform,18.05398623247556,2.938920838494304
+train,case_109_slice_441,Unsharp masking (k=0.5),Sharpening,30.654967996974666,2.00123498493222
+train,case_109_slice_441,Laplacian (c=0.25),Sharpening,22.193645670016465,1.1619715835161186
+train,case_109_slice_441,HE,Histogram,22.78272965601117,2.4445181232851056
+train,case_109_slice_441,CLAHE (clip_limit=1.0),Histogram,27.059665682410493,1.9393575653644877
+train,case_109_slice_441,Gaussian LPF (D0=80),Frequency low pass,21.84351028192275,5.306616359364281
+train,case_109_slice_441,Gaussian HPF (D0=15),Freq. high pass (HFE),28.046002191313306,2.2489930535500195
+train,case_109_slice_444,Original,-,,2.639997163085514
+train,case_109_slice_444,Bilateral (d=13),Edge-preserving,31.13902291478737,5.037520619392828
+train,case_109_slice_444,Median (k=9),Smoothing,21.168333615740803,5.5338118444600894
+train,case_109_slice_444,Average (k=7),Smoothing,21.14540748958379,5.088950014495957
+train,case_109_slice_444,Gamma (gamma=0.5),Intensity transform,18.13323815179066,2.9184041781478425
+train,case_109_slice_444,Unsharp masking (k=0.5),Sharpening,30.73680317420881,1.9926757136863111
+train,case_109_slice_444,Laplacian (c=0.25),Sharpening,22.278815811354,1.1488586081724994
+train,case_109_slice_444,HE,Histogram,22.501135648600496,2.450141315332743
+train,case_109_slice_444,CLAHE (clip_limit=1.0),Histogram,27.0216184909065,1.9959070111686619
+train,case_109_slice_444,Gaussian LPF (D0=80),Frequency low pass,21.968463358497626,5.1576362937053
+train,case_109_slice_444,Gaussian HPF (D0=15),Freq. high pass (HFE),28.128174224752577,2.245843110947616
+train,case_109_slice_446,Original,-,,2.390447771313161
+train,case_109_slice_446,Bilateral (d=13),Edge-preserving,31.292359440639572,4.3546331539312435
+train,case_109_slice_446,Median (k=9),Smoothing,21.09107969465925,4.717458236065695
+train,case_109_slice_446,Average (k=7),Smoothing,21.143178450562484,4.378957949787752
+train,case_109_slice_446,Gamma (gamma=0.5),Intensity transform,18.215759436465675,2.6097892336429305
+train,case_109_slice_446,Unsharp masking (k=0.5),Sharpening,30.802174249939426,1.8138425927714887
+train,case_109_slice_446,Laplacian (c=0.25),Sharpening,22.319899639181862,1.0571966523849292
+train,case_109_slice_446,HE,Histogram,22.54386998392883,2.2673437761219417
+train,case_109_slice_446,CLAHE (clip_limit=1.0),Histogram,27.042878015110507,1.8865029703992267
+train,case_109_slice_446,Gaussian LPF (D0=80),Frequency low pass,21.971647964569563,4.420811477928156
+train,case_109_slice_446,Gaussian HPF (D0=15),Freq. high pass (HFE),28.133002774576102,2.043805422246999
+train,case_109_slice_448,Original,-,,2.484153740310623
+train,case_109_slice_448,Bilateral (d=13),Edge-preserving,31.3852461597541,4.569145102847879
+train,case_109_slice_448,Median (k=9),Smoothing,20.98739554451175,4.790066460237844
+train,case_109_slice_448,Average (k=7),Smoothing,21.11893142787278,4.564506007348416
+train,case_109_slice_448,Gamma (gamma=0.5),Intensity transform,18.29125341986967,2.7372672846997
+train,case_109_slice_448,Unsharp masking (k=0.5),Sharpening,30.80766191391518,1.8852225484471883
+train,case_109_slice_448,Laplacian (c=0.25),Sharpening,22.409237753038816,1.0762258467326915
+train,case_109_slice_448,HE,Histogram,22.52668215771198,2.4026865598464178
+train,case_109_slice_448,CLAHE (clip_limit=1.0),Histogram,26.90545575177864,1.9313875468323196
+train,case_109_slice_448,Gaussian LPF (D0=80),Frequency low pass,21.95386851275691,4.61977356122313
+train,case_109_slice_448,Gaussian HPF (D0=15),Freq. high pass (HFE),28.192053345038453,2.139556804034409
+train,case_109_slice_451,Original,-,,2.5366229314568915
+train,case_109_slice_451,Bilateral (d=13),Edge-preserving,31.5930213903945,4.668786973570961
+train,case_109_slice_451,Median (k=9),Smoothing,20.964466410688118,4.878931935366389
+train,case_109_slice_451,Average (k=7),Smoothing,21.10676914316774,4.525367003553476
+train,case_109_slice_451,Gamma (gamma=0.5),Intensity transform,18.42549642052243,2.7817383660852815
+train,case_109_slice_451,Unsharp masking (k=0.5),Sharpening,30.94786370085486,1.9236266254164915
+train,case_109_slice_451,Laplacian (c=0.25),Sharpening,22.549390593544754,1.1019771186860716
+train,case_109_slice_451,HE,Histogram,22.79311046858911,2.525610427129617
+train,case_109_slice_451,CLAHE (clip_limit=1.0),Histogram,26.972630201731945,1.9956276109296065
+train,case_109_slice_451,Gaussian LPF (D0=80),Frequency low pass,21.940195362689398,4.578356123702185
+train,case_109_slice_451,Gaussian HPF (D0=15),Freq. high pass (HFE),28.28328017548281,2.209042149301618
+train,case_64_slice_177,Original,-,,2.1978963911456395
+train,case_64_slice_177,Bilateral (d=13),Edge-preserving,30.000275068372403,2.867458916143162
+train,case_64_slice_177,Median (k=9),Smoothing,20.443811070689367,3.555552721405245
+train,case_64_slice_177,Average (k=7),Smoothing,21.146127569336535,3.3383224132921976
+train,case_64_slice_177,Gamma (gamma=0.5),Intensity transform,18.84929413977368,2.093847338345771
+train,case_64_slice_177,Unsharp masking (k=0.5),Sharpening,28.745867123525557,1.7596654354512096
+train,case_64_slice_177,Laplacian (c=0.25),Sharpening,20.421682712591732,1.1187964397028478
+train,case_64_slice_177,HE,Histogram,34.928335428154014,2.3554259376499735
+train,case_64_slice_177,CLAHE (clip_limit=1.0),Histogram,27.65146700313641,2.0337575425163665
+train,case_64_slice_177,Gaussian LPF (D0=80),Frequency low pass,21.879762017894517,3.3695425351504067
+train,case_64_slice_177,Gaussian HPF (D0=15),Freq. high pass (HFE),25.83939258149378,1.900573963408184
+train,case_64_slice_182,Original,-,,2.695477214844902
+train,case_64_slice_182,Bilateral (d=13),Edge-preserving,30.187983791638707,3.904160334231767
+train,case_64_slice_182,Median (k=9),Smoothing,20.788756704699516,5.099299636277983
+train,case_64_slice_182,Average (k=7),Smoothing,21.54813364812548,4.364402368695212
+train,case_64_slice_182,Gamma (gamma=0.5),Intensity transform,19.000561271532025,2.773414545852744
+train,case_64_slice_182,Unsharp masking (k=0.5),Sharpening,29.00013818578218,2.0888710947344253
+train,case_64_slice_182,Laplacian (c=0.25),Sharpening,20.95216127252488,1.2933489932192954
+train,case_64_slice_182,HE,Histogram,32.108331611546205,2.8169695124822223
+train,case_64_slice_182,CLAHE (clip_limit=1.0),Histogram,28.05623729448179,2.194160225840869
+train,case_64_slice_182,Gaussian LPF (D0=80),Frequency low pass,22.305883925990734,4.424516249275038
+train,case_64_slice_182,Gaussian HPF (D0=15),Freq. high pass (HFE),25.95418121840921,2.207309098114373
+train,case_64_slice_188,Original,-,,3.028631205106376
+train,case_64_slice_188,Bilateral (d=13),Edge-preserving,29.938665105443288,4.885970266719701
+train,case_64_slice_188,Median (k=9),Smoothing,20.45261145593249,6.469831110090396
+train,case_64_slice_188,Average (k=7),Smoothing,21.14704952795681,5.396288195723853
+train,case_64_slice_188,Gamma (gamma=0.5),Intensity transform,19.370256060570245,3.2348385232165997
+train,case_64_slice_188,Unsharp masking (k=0.5),Sharpening,28.759784389739394,2.309946958519901
+train,case_64_slice_188,Laplacian (c=0.25),Sharpening,20.545866261836395,1.375581380380696
+train,case_64_slice_188,HE,Histogram,25.320566303548034,2.8806062467560634
+train,case_64_slice_188,CLAHE (clip_limit=1.0),Histogram,28.583988448797054,2.3827779093411965
+train,case_64_slice_188,Gaussian LPF (D0=80),Frequency low pass,21.882394425450165,5.535158402063684
+train,case_64_slice_188,Gaussian HPF (D0=15),Freq. high pass (HFE),26.047472715051377,2.466677993340229
+train,case_64_slice_194,Original,-,,2.802345365662827
+train,case_64_slice_194,Bilateral (d=13),Edge-preserving,29.84517286495377,4.450045229343411
+train,case_64_slice_194,Median (k=9),Smoothing,20.526642224295053,5.413939668493653
+train,case_64_slice_194,Average (k=7),Smoothing,21.09461672917856,5.045979921259039
+train,case_64_slice_194,Gamma (gamma=0.5),Intensity transform,19.26120872139097,3.0949922000400094
+train,case_64_slice_194,Unsharp masking (k=0.5),Sharpening,28.708612101249706,2.119529081286245
+train,case_64_slice_194,Laplacian (c=0.25),Sharpening,20.328595547838976,1.213425925845608
+train,case_64_slice_194,HE,Histogram,25.084469693369126,2.7422007507523
+train,case_64_slice_194,CLAHE (clip_limit=1.0),Histogram,28.628233689548427,2.0416432819908663
+train,case_64_slice_194,Gaussian LPF (D0=80),Frequency low pass,21.83437400609477,5.152850368492811
+train,case_64_slice_194,Gaussian HPF (D0=15),Freq. high pass (HFE),25.910983301509177,2.2741935265489883
+train,case_64_slice_199,Original,-,,3.2489921633644054
+train,case_64_slice_199,Bilateral (d=13),Edge-preserving,30.264153502817667,5.967749592694603
+train,case_64_slice_199,Median (k=9),Smoothing,21.5202924170423,7.123632346451103
+train,case_64_slice_199,Average (k=7),Smoothing,21.817743483412002,6.317542428229454
+train,case_64_slice_199,Gamma (gamma=0.5),Intensity transform,19.552724097210913,3.651109016106602
+train,case_64_slice_199,Unsharp masking (k=0.5),Sharpening,29.62952746935806,2.390952263918611
+train,case_64_slice_199,Laplacian (c=0.25),Sharpening,21.46425463340063,1.3752604633679368
+train,case_64_slice_199,HE,Histogram,25.43886172611606,2.976142512805131
+train,case_64_slice_199,CLAHE (clip_limit=1.0),Histogram,28.44908146163986,2.2637486783708822
+train,case_64_slice_199,Gaussian LPF (D0=80),Frequency low pass,22.574247545417336,6.4481619538840524
+train,case_64_slice_199,Gaussian HPF (D0=15),Freq. high pass (HFE),26.24472119295776,2.4897001787885413
+train,case_88_slice_425,Original,-,,2.269062501723338
+train,case_88_slice_425,Bilateral (d=13),Edge-preserving,30.543135147222607,3.6558890213656676
+train,case_88_slice_425,Median (k=9),Smoothing,21.04230246670509,3.8150153352632006
+train,case_88_slice_425,Average (k=7),Smoothing,21.00419861916134,3.17968968565419
+train,case_88_slice_425,Gamma (gamma=0.5),Intensity transform,17.443193729894016,2.428946110227909
+train,case_88_slice_425,Unsharp masking (k=0.5),Sharpening,29.690499327405902,1.767911463794625
+train,case_88_slice_425,Laplacian (c=0.25),Sharpening,22.788433284357012,1.1774589454358602
+train,case_88_slice_425,HE,Histogram,26.389139203451837,2.1928398412105876
+train,case_88_slice_425,CLAHE (clip_limit=1.0),Histogram,27.378924953469056,1.83036006892878
+train,case_88_slice_425,Gaussian LPF (D0=80),Frequency low pass,21.84632413358233,3.223874522801203
+train,case_88_slice_425,Gaussian HPF (D0=15),Freq. high pass (HFE),26.234079316719182,1.9399229868132233
+train,case_88_slice_430,Original,-,,1.78903253613823
+train,case_88_slice_430,Bilateral (d=13),Edge-preserving,30.52037873823789,2.400481380437851
+train,case_88_slice_430,Median (k=9),Smoothing,20.90202914954249,2.8634518621547937
+train,case_88_slice_430,Average (k=7),Smoothing,20.97545415478232,2.429385894287242
+train,case_88_slice_430,Gamma (gamma=0.5),Intensity transform,17.510919243915783,1.636328763286174
+train,case_88_slice_430,Unsharp masking (k=0.5),Sharpening,29.616357547914504,1.4745208088510533
+train,case_88_slice_430,Laplacian (c=0.25),Sharpening,22.6559573619302,1.0538675528377144
+train,case_88_slice_430,HE,Histogram,26.99636651325148,1.7507300862549868
+train,case_88_slice_430,CLAHE (clip_limit=1.0),Histogram,27.755897882458175,1.5595989068819187
+train,case_88_slice_430,Gaussian LPF (D0=80),Frequency low pass,21.824934521759054,2.4366610715668817
+train,case_88_slice_430,Gaussian HPF (D0=15),Freq. high pass (HFE),26.278865794851903,1.5804263679086195
+train,case_88_slice_453,Original,-,,1.8555093145204051
+train,case_88_slice_453,Bilateral (d=13),Edge-preserving,30.63690581623526,2.572938250015687
+train,case_88_slice_453,Median (k=9),Smoothing,21.221707172436748,2.694667769988999
+train,case_88_slice_453,Average (k=7),Smoothing,21.225752840119366,2.443047883467167
+train,case_88_slice_453,Gamma (gamma=0.5),Intensity transform,17.533088680097983,1.9011437901049741
+train,case_88_slice_453,Unsharp masking (k=0.5),Sharpening,30.186173436281592,1.4929114907462153
+train,case_88_slice_453,Laplacian (c=0.25),Sharpening,22.817918844847483,1.0721964695950594
+train,case_88_slice_453,HE,Histogram,26.44214890284552,1.8781049423636778
+train,case_88_slice_453,CLAHE (clip_limit=1.0),Histogram,27.25942211465751,1.6287642838454368
+train,case_88_slice_453,Gaussian LPF (D0=80),Frequency low pass,22.08745963923352,2.4505728282964916
+train,case_88_slice_453,Gaussian HPF (D0=15),Freq. high pass (HFE),26.906127243773955,1.5016007050366742
+train,case_88_slice_462,Original,-,,1.9008394392730714
+train,case_88_slice_462,Bilateral (d=13),Edge-preserving,30.917478367687874,2.5626798035739093
+train,case_88_slice_462,Median (k=9),Smoothing,21.412559906748232,2.7135424454858463
+train,case_88_slice_462,Average (k=7),Smoothing,21.30043802598482,2.4806894848797953
+train,case_88_slice_462,Gamma (gamma=0.5),Intensity transform,17.70001892895437,1.970182210674036
+train,case_88_slice_462,Unsharp masking (k=0.5),Sharpening,30.47308415206908,1.5524826272978485
+train,case_88_slice_462,Laplacian (c=0.25),Sharpening,23.004165182143375,1.1228339742560023
+train,case_88_slice_462,HE,Histogram,26.435175746250774,1.8980014809750376
+train,case_88_slice_462,CLAHE (clip_limit=1.0),Histogram,27.382452088185314,1.8287469556687022
+train,case_88_slice_462,Gaussian LPF (D0=80),Frequency low pass,22.14737674035902,2.481253744856355
+train,case_88_slice_462,Gaussian HPF (D0=15),Freq. high pass (HFE),26.993293687667233,1.5708542634529026
+train,case_88_slice_466,Original,-,,2.190641938410024
+train,case_88_slice_466,Bilateral (d=13),Edge-preserving,31.045003816406126,3.1552401337286464
+train,case_88_slice_466,Median (k=9),Smoothing,21.447577625390227,3.388387838274362
+train,case_88_slice_466,Average (k=7),Smoothing,21.375173039949566,3.04581980887566
+train,case_88_slice_466,Gamma (gamma=0.5),Intensity transform,17.779436921113497,2.313946035798161
+train,case_88_slice_466,Unsharp masking (k=0.5),Sharpening,30.763937135071448,1.7518676571021692
+train,case_88_slice_466,Laplacian (c=0.25),Sharpening,23.02712751151961,1.2183061439179643
+train,case_88_slice_466,HE,Histogram,25.772096605701922,2.1601153923761824
+train,case_88_slice_466,CLAHE (clip_limit=1.0),Histogram,27.43006443101674,2.1440485954413604
+train,case_88_slice_466,Gaussian LPF (D0=80),Frequency low pass,22.22436581551812,3.049788063452067
+train,case_88_slice_466,Gaussian HPF (D0=15),Freq. high pass (HFE),27.216024559999017,1.8032294659034418
+train,case_88_slice_471,Original,-,,2.177547690612094
+train,case_88_slice_471,Bilateral (d=13),Edge-preserving,31.243375410140686,2.9618243887309985
+train,case_88_slice_471,Median (k=9),Smoothing,21.708172275472755,3.2948551680804985
+train,case_88_slice_471,Average (k=7),Smoothing,21.48695748804417,2.959810366775014
+train,case_88_slice_471,Gamma (gamma=0.5),Intensity transform,17.94219187075693,2.1637215244553496
+train,case_88_slice_471,Unsharp masking (k=0.5),Sharpening,31.072752632634035,1.7783954481335784
+train,case_88_slice_471,Laplacian (c=0.25),Sharpening,23.129240665088666,1.2356322845717442
+train,case_88_slice_471,HE,Histogram,25.455837538583573,2.1693333317781547
+train,case_88_slice_471,CLAHE (clip_limit=1.0),Histogram,27.761029548849493,2.328093804095479
+train,case_88_slice_471,Gaussian LPF (D0=80),Frequency low pass,22.343977072656628,2.9613810814681005
+train,case_88_slice_471,Gaussian HPF (D0=15),Freq. high pass (HFE),27.532584299760423,1.898765104193771
+test,case_70_slice_270,Original,-,,1.8459749132658394
+test,case_70_slice_270,Bilateral (d=13),Edge-preserving,30.251300221768233,2.6935857151194855
+test,case_70_slice_270,Median (k=9),Smoothing,22.27143962350082,3.1165833051319227
+test,case_70_slice_270,Average (k=7),Smoothing,22.80685464898983,2.9436653842490945
+test,case_70_slice_270,Gamma (gamma=0.5),Intensity transform,19.576172894538836,1.9688887644350517
+test,case_70_slice_270,Unsharp masking (k=0.5),Sharpening,30.11114578804628,1.4359345912802035
+test,case_70_slice_270,Laplacian (c=0.25),Sharpening,21.709975819110788,0.8985603401211679
+test,case_70_slice_270,HE,Histogram,22.97127123941007,1.6306391243656595
+test,case_70_slice_270,CLAHE (clip_limit=1.0),Histogram,29.480254391281573,1.9594147919499405
+test,case_70_slice_270,Gaussian LPF (D0=80),Frequency low pass,23.610850145492094,2.955088953530283
+test,case_70_slice_270,Gaussian HPF (D0=15),Freq. high pass (HFE),27.49704588407492,1.5539049036532007
+test,case_70_slice_272,Original,-,,1.9259013665076856
+test,case_70_slice_272,Bilateral (d=13),Edge-preserving,30.191886628242052,2.8877182724179553
+test,case_70_slice_272,Median (k=9),Smoothing,22.350808814977412,3.3193490247476762
+test,case_70_slice_272,Average (k=7),Smoothing,22.84618874532795,3.1344855748416665
+test,case_70_slice_272,Gamma (gamma=0.5),Intensity transform,19.635703229782685,2.0648972298650348
+test,case_70_slice_272,Unsharp masking (k=0.5),Sharpening,30.108181923595797,1.4917499839317603
+test,case_70_slice_272,Laplacian (c=0.25),Sharpening,21.641387531183756,0.9121438111759981
+test,case_70_slice_272,HE,Histogram,22.64490951985271,1.6731240761658102
+test,case_70_slice_272,CLAHE (clip_limit=1.0),Histogram,28.83334135735097,1.9763941737538995
+test,case_70_slice_272,Gaussian LPF (D0=80),Frequency low pass,23.630923261880987,3.1505761647898725
+test,case_70_slice_272,Gaussian HPF (D0=15),Freq. high pass (HFE),27.565279632641982,1.6336516048470284
+test,case_70_slice_273,Original,-,,2.001356564487899
+test,case_70_slice_273,Bilateral (d=13),Edge-preserving,30.15983670974192,3.0589520386332847
+test,case_70_slice_273,Median (k=9),Smoothing,22.402109690855802,3.5383240775867026
+test,case_70_slice_273,Average (k=7),Smoothing,22.893140537673574,3.2946131721902114
+test,case_70_slice_273,Gamma (gamma=0.5),Intensity transform,19.67340990641103,2.1342020237275996
+test,case_70_slice_273,Unsharp masking (k=0.5),Sharpening,30.1643958999234,1.5508187500548847
+test,case_70_slice_273,Laplacian (c=0.25),Sharpening,21.686337697159594,0.9499324274215372
+test,case_70_slice_273,HE,Histogram,22.505806031986417,1.7166858322585228
+test,case_70_slice_273,CLAHE (clip_limit=1.0),Histogram,28.536088396272913,2.037063314658594
+test,case_70_slice_273,Gaussian LPF (D0=80),Frequency low pass,23.66654706048182,3.317746928333344
+test,case_70_slice_273,Gaussian HPF (D0=15),Freq. high pass (HFE),27.60867577983354,1.7006512639918558
+test,case_70_slice_274,Original,-,,1.9825514679720642
+test,case_70_slice_274,Bilateral (d=13),Edge-preserving,30.15514552308143,3.070068549816051
+test,case_70_slice_274,Median (k=9),Smoothing,22.425595064537017,3.582772631574324
+test,case_70_slice_274,Average (k=7),Smoothing,22.92039579383538,3.3338435448418613
+test,case_70_slice_274,Gamma (gamma=0.5),Intensity transform,19.683833331457087,2.106154004850186
+test,case_70_slice_274,Unsharp masking (k=0.5),Sharpening,30.19788332669801,1.5276652922689011
+test,case_70_slice_274,Laplacian (c=0.25),Sharpening,21.723045742752134,0.9266835953841782
+test,case_70_slice_274,HE,Histogram,22.46156448442909,1.707194970678551
+test,case_70_slice_274,CLAHE (clip_limit=1.0),Histogram,28.440144842837846,1.9791452007900927
+test,case_70_slice_274,Gaussian LPF (D0=80),Frequency low pass,23.696343389541973,3.360752302480733
+test,case_70_slice_274,Gaussian HPF (D0=15),Freq. high pass (HFE),27.648010600932444,1.6840155440809004
+test,case_70_slice_275,Original,-,,1.9547703061462838
+test,case_70_slice_275,Bilateral (d=13),Edge-preserving,30.150771174559353,3.022253447481545
+test,case_70_slice_275,Median (k=9),Smoothing,22.417626512602055,3.543673418618566
+test,case_70_slice_275,Average (k=7),Smoothing,22.916577868893707,3.2928479889878988
+test,case_70_slice_275,Gamma (gamma=0.5),Intensity transform,19.669877353625864,2.0710171478108137
+test,case_70_slice_275,Unsharp masking (k=0.5),Sharpening,30.20014863202146,1.504903746199272
+test,case_70_slice_275,Laplacian (c=0.25),Sharpening,21.724322204053177,0.9208666117523986
+test,case_70_slice_275,HE,Histogram,22.547954673420996,1.6944608661823601
+test,case_70_slice_275,CLAHE (clip_limit=1.0),Histogram,28.56346209080291,1.9855601404191079
+test,case_70_slice_275,Gaussian LPF (D0=80),Frequency low pass,23.691856237088622,3.3135771410117587
+test,case_70_slice_275,Gaussian HPF (D0=15),Freq. high pass (HFE),27.675838809425013,1.6600136795896723
+test,case_70_slice_277,Original,-,,1.6042258031470258
+test,case_70_slice_277,Bilateral (d=13),Edge-preserving,30.10677085985154,2.450962311409569
+test,case_70_slice_277,Median (k=9),Smoothing,22.48169476191592,2.8205209428211537
+test,case_70_slice_277,Average (k=7),Smoothing,22.932949779555983,2.6954979092704296
+test,case_70_slice_277,Gamma (gamma=0.5),Intensity transform,19.589309392383637,1.7008411411193425
+test,case_70_slice_277,Unsharp masking (k=0.5),Sharpening,30.168746917719638,1.2457994906960637
+test,case_70_slice_277,Laplacian (c=0.25),Sharpening,21.64966698729398,0.7351799682102453
+test,case_70_slice_277,HE,Histogram,23.054666615495492,1.4568720735968987
+test,case_70_slice_277,CLAHE (clip_limit=1.0),Histogram,28.336442465717187,1.7189993233780134
+test,case_70_slice_277,Gaussian LPF (D0=80),Frequency low pass,23.70174275117641,2.7070184151545633
+test,case_70_slice_277,Gaussian HPF (D0=15),Freq. high pass (HFE),27.632946381290772,1.4275963922690131
+test,case_82_slice_386,Original,-,,1.866915437320292
+test,case_82_slice_386,Bilateral (d=13),Edge-preserving,30.281292337483656,2.5601894559943763
+test,case_82_slice_386,Median (k=9),Smoothing,21.20647185700141,2.9461053654951934
+test,case_82_slice_386,Average (k=7),Smoothing,22.013669931861624,2.7420313686179503
+test,case_82_slice_386,Gamma (gamma=0.5),Intensity transform,17.896453208105626,1.8233713042862174
+test,case_82_slice_386,Unsharp masking (k=0.5),Sharpening,30.053732402100856,1.4803514614097761
+test,case_82_slice_386,Laplacian (c=0.25),Sharpening,22.8841643586023,1.078097930977751
+test,case_82_slice_386,HE,Histogram,25.009225332820705,1.939707103552579
+test,case_82_slice_386,CLAHE (clip_limit=1.0),Histogram,28.350522036153222,1.4493962473275583
+test,case_82_slice_386,Gaussian LPF (D0=80),Frequency low pass,22.938252729775858,2.7363671158745797
+test,case_82_slice_386,Gaussian HPF (D0=15),Freq. high pass (HFE),27.587675682506642,1.5687828651885523
+test,case_82_slice_392,Original,-,,1.8300283960591401
+test,case_82_slice_392,Bilateral (d=13),Edge-preserving,30.148812261815028,2.431870440928913
+test,case_82_slice_392,Median (k=9),Smoothing,20.978556542736307,2.7930520680763293
+test,case_82_slice_392,Average (k=7),Smoothing,21.802616718848718,2.67464327269485
+test,case_82_slice_392,Gamma (gamma=0.5),Intensity transform,17.84078974300266,1.7250537838336046
+test,case_82_slice_392,Unsharp masking (k=0.5),Sharpening,29.925361019059956,1.4587391616139582
+test,case_82_slice_392,Laplacian (c=0.25),Sharpening,22.648413795172964,1.0756556732462559
+test,case_82_slice_392,HE,Histogram,24.825375542504542,1.9157358533832274
+test,case_82_slice_392,CLAHE (clip_limit=1.0),Histogram,27.978733879272838,1.5635546636984627
+test,case_82_slice_392,Gaussian LPF (D0=80),Frequency low pass,22.725976276074583,2.6668706683699726
+test,case_82_slice_392,Gaussian HPF (D0=15),Freq. high pass (HFE),27.571979526434383,1.5340022444755526
+test,case_82_slice_394,Original,-,,1.8937585963484043
+test,case_82_slice_394,Bilateral (d=13),Edge-preserving,30.10499064347837,2.509547024728499
+test,case_82_slice_394,Median (k=9),Smoothing,21.138683665513174,2.888374285060266
+test,case_82_slice_394,Average (k=7),Smoothing,21.876501155282035,2.7234742795783995
+test,case_82_slice_394,Gamma (gamma=0.5),Intensity transform,17.825802361747105,1.7724055899727027
+test,case_82_slice_394,Unsharp masking (k=0.5),Sharpening,29.88786996406968,1.5178759483693953
+test,case_82_slice_394,Laplacian (c=0.25),Sharpening,22.522169019998557,1.1127065338547377
+test,case_82_slice_394,HE,Histogram,24.773798689325844,1.975062163369283
+test,case_82_slice_394,CLAHE (clip_limit=1.0),Histogram,28.078470368331473,1.6404800921113658
+test,case_82_slice_394,Gaussian LPF (D0=80),Frequency low pass,22.781152183202348,2.720262012565502
+test,case_82_slice_394,Gaussian HPF (D0=15),Freq. high pass (HFE),27.57279694240747,1.5991847962355792
+test,case_82_slice_401,Original,-,,1.6836633670724932
+test,case_82_slice_401,Bilateral (d=13),Edge-preserving,30.09383568878775,2.312369402819726
+test,case_82_slice_401,Median (k=9),Smoothing,21.313754186493878,2.6803537151349284
+test,case_82_slice_401,Average (k=7),Smoothing,22.051811596830202,2.487238476407089
+test,case_82_slice_401,Gamma (gamma=0.5),Intensity transform,17.778469396607683,1.5993433017880507
+test,case_82_slice_401,Unsharp masking (k=0.5),Sharpening,30.11327266567937,1.33317197193179
+test,case_82_slice_401,Laplacian (c=0.25),Sharpening,22.7593279221713,0.9813893505033966
+test,case_82_slice_401,HE,Histogram,24.417285481270227,1.728808970689602
+test,case_82_slice_401,CLAHE (clip_limit=1.0),Histogram,27.95235359348637,1.5290155641590146
+test,case_82_slice_401,Gaussian LPF (D0=80),Frequency low pass,22.96179541695771,2.4851031305313582
+test,case_82_slice_401,Gaussian HPF (D0=15),Freq. high pass (HFE),27.715428890337908,1.3801281042635356
+test,case_82_slice_405,Original,-,,1.8349626211622199
+test,case_82_slice_405,Bilateral (d=13),Edge-preserving,30.044763426169496,2.61688740258978
+test,case_82_slice_405,Median (k=9),Smoothing,21.277522978744884,3.1130455136723683
+test,case_82_slice_405,Average (k=7),Smoothing,22.058041182720572,2.8952691945291327
+test,case_82_slice_405,Gamma (gamma=0.5),Intensity transform,17.81474434898029,1.8606521005502539
+test,case_82_slice_405,Unsharp masking (k=0.5),Sharpening,30.089216259127983,1.421170719046893
+test,case_82_slice_405,Laplacian (c=0.25),Sharpening,22.679335351148545,1.034579063932885
+test,case_82_slice_405,HE,Histogram,25.029282562673856,1.8406531685118874
+test,case_82_slice_405,CLAHE (clip_limit=1.0),Histogram,27.95141209263951,1.706741468240074
+test,case_82_slice_405,Gaussian LPF (D0=80),Frequency low pass,22.978455851220005,2.8947543609302944
+test,case_82_slice_405,Gaussian HPF (D0=15),Freq. high pass (HFE),27.70350623793712,1.4864635711837952
+test,case_82_slice_409,Original,-,,1.5940241307063134
+test,case_82_slice_409,Bilateral (d=13),Edge-preserving,29.8678102183299,2.2713764727347656
+test,case_82_slice_409,Median (k=9),Smoothing,21.044697627828562,2.7636939059653325
+test,case_82_slice_409,Average (k=7),Smoothing,21.877106671666407,2.5720423279094766
+test,case_82_slice_409,Gamma (gamma=0.5),Intensity transform,17.79378672131005,1.5937513604404197
+test,case_82_slice_409,Unsharp masking (k=0.5),Sharpening,29.82944469604881,1.2282136415057818
+test,case_82_slice_409,Laplacian (c=0.25),Sharpening,22.28822982502927,0.8958535429535148
+test,case_82_slice_409,HE,Histogram,24.930344872596866,1.641623060674103
+test,case_82_slice_409,CLAHE (clip_limit=1.0),Histogram,28.065584187261816,1.4043287466946464
+test,case_82_slice_409,Gaussian LPF (D0=80),Frequency low pass,22.78901710010865,2.562952201458994
+test,case_82_slice_409,Gaussian HPF (D0=15),Freq. high pass (HFE),27.61139639985489,1.2716276485886977
+test,case_56_slice_184,Original,-,,2.5554125484538024
+test,case_56_slice_184,Bilateral (d=13),Edge-preserving,30.80022526090367,3.3963340067950822
+test,case_56_slice_184,Median (k=9),Smoothing,20.540823717956457,3.9408246083003853
+test,case_56_slice_184,Average (k=7),Smoothing,21.719038702730526,3.50484369834124
+test,case_56_slice_184,Gamma (gamma=0.5),Intensity transform,18.962907376228927,2.4656277019333572
+test,case_56_slice_184,Unsharp masking (k=0.5),Sharpening,29.75656087551102,2.0415508985644615
+test,case_56_slice_184,Laplacian (c=0.25),Sharpening,22.586579777878658,1.4101000851135748
+test,case_56_slice_184,HE,Histogram,30.810267262580176,2.4895271522033373
+test,case_56_slice_184,CLAHE (clip_limit=1.0),Histogram,29.41227203553488,1.6589916401956706
+test,case_56_slice_184,Gaussian LPF (D0=80),Frequency low pass,22.512982969165307,3.526434064355783
+test,case_56_slice_184,Gaussian HPF (D0=15),Freq. high pass (HFE),26.594825961747365,1.9776684824535777
+test,case_56_slice_190,Original,-,,2.452275598409548
+test,case_56_slice_190,Bilateral (d=13),Edge-preserving,30.614859987291627,3.2140727317239746
+test,case_56_slice_190,Median (k=9),Smoothing,20.564871026776483,3.850384425302068
+test,case_56_slice_190,Average (k=7),Smoothing,21.7654300731595,3.6184760915822953
+test,case_56_slice_190,Gamma (gamma=0.5),Intensity transform,18.90863899587247,2.3750642097549917
+test,case_56_slice_190,Unsharp masking (k=0.5),Sharpening,29.757580444816814,1.939668078748007
+test,case_56_slice_190,Laplacian (c=0.25),Sharpening,22.448826666352208,1.3389809622813587
+test,case_56_slice_190,HE,Histogram,31.118062087787543,2.485031609596761
+test,case_56_slice_190,CLAHE (clip_limit=1.0),Histogram,28.590199795669676,1.5080991620097086
+test,case_56_slice_190,Gaussian LPF (D0=80),Frequency low pass,22.565664243668884,3.624893170860768
+test,case_56_slice_190,Gaussian HPF (D0=15),Freq. high pass (HFE),26.89228408490791,1.8919729371506104
+test,case_56_slice_196,Original,-,,3.2060450398098244
+test,case_56_slice_196,Bilateral (d=13),Edge-preserving,30.75210679336034,4.844185336368379
+test,case_56_slice_196,Median (k=9),Smoothing,20.744612368757664,5.512152136100571
+test,case_56_slice_196,Average (k=7),Smoothing,21.866163655085433,4.997975273883317
+test,case_56_slice_196,Gamma (gamma=0.5),Intensity transform,19.07440804570564,3.380601236125211
+test,case_56_slice_196,Unsharp masking (k=0.5),Sharpening,29.875188455376946,2.437199125740843
+test,case_56_slice_196,Laplacian (c=0.25),Sharpening,22.729230357712524,1.581088867847277
+test,case_56_slice_196,HE,Histogram,28.44970276831853,2.8561625758058704
+test,case_56_slice_196,CLAHE (clip_limit=1.0),Histogram,28.867659377498732,1.8747368648268279
+test,case_56_slice_196,Gaussian LPF (D0=80),Frequency low pass,22.645555782414775,5.029513668364612
+test,case_56_slice_196,Gaussian HPF (D0=15),Freq. high pass (HFE),26.97825227003615,2.3903013170270997
+test,case_56_slice_203,Original,-,,3.680195526325771
+test,case_56_slice_203,Bilateral (d=13),Edge-preserving,31.081331123049218,6.56522693307072
+test,case_56_slice_203,Median (k=9),Smoothing,20.941936832404924,7.097144303007116
+test,case_56_slice_203,Average (k=7),Smoothing,21.875040915613315,6.160028249368612
+test,case_56_slice_203,Gamma (gamma=0.5),Intensity transform,19.16196810719658,4.059082126488319
+test,case_56_slice_203,Unsharp masking (k=0.5),Sharpening,30.29305064150072,2.720139956032791
+test,case_56_slice_203,Laplacian (c=0.25),Sharpening,23.302348004051616,1.679718717541287
+test,case_56_slice_203,HE,Histogram,28.36291163403077,3.071450922264582
+test,case_56_slice_203,CLAHE (clip_limit=1.0),Histogram,28.866751957204638,2.0052046419719427
+test,case_56_slice_203,Gaussian LPF (D0=80),Frequency low pass,22.647756091611704,6.209285390034905
+test,case_56_slice_203,Gaussian HPF (D0=15),Freq. high pass (HFE),27.018430549430104,2.714316938160922
+test,case_56_slice_209,Original,-,,3.599625897026448
+test,case_56_slice_209,Bilateral (d=13),Edge-preserving,31.656730856751945,6.818959554051986
+test,case_56_slice_209,Median (k=9),Smoothing,21.296983649552025,7.416061041248287
+test,case_56_slice_209,Average (k=7),Smoothing,21.99440873056041,6.467813256380965
+test,case_56_slice_209,Gamma (gamma=0.5),Intensity transform,19.5373400140604,4.006705519224335
+test,case_56_slice_209,Unsharp masking (k=0.5),Sharpening,30.731253812535016,2.6346654062327484
+test,case_56_slice_209,Laplacian (c=0.25),Sharpening,23.742787567760708,1.5769352273386448
+test,case_56_slice_209,HE,Histogram,30.332761655561274,3.1265731429645895
+test,case_56_slice_209,CLAHE (clip_limit=1.0),Histogram,29.06555937250067,1.7630891768969934
+test,case_56_slice_209,Gaussian LPF (D0=80),Frequency low pass,22.772308764032417,6.51683647347301
+test,case_56_slice_209,Gaussian HPF (D0=15),Freq. high pass (HFE),27.074486756298487,2.670137644504199

@@ -1,0 +1,12 @@
+# Tested with Python 3.12. tkinter comes with Python and is needed for app.py.
+numpy
+opencv-python
+scipy
+scikit-image
+pandas
+matplotlib
+nibabel
+scikit-learn==1.10.0
+ipywidgets
+openpyxl
+notebook

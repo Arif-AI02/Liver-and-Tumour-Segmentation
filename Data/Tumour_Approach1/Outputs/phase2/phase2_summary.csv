@@ -1,0 +1,7 @@
+method,train_dice,train_iou,train_accuracy,test_dice,test_iou,test_accuracy
+Adaptive thresholding,0.617,0.465,0.988,0.600,0.444,0.983
+Split and merge,0.710,0.566,0.992,0.794,0.662,0.992
+K-means (extra),0.723,0.593,0.994,0.808,0.682,0.993
+Adaptive thresholding + morphology,0.786,0.665,0.996,0.888,0.801,0.997
+Split and merge + morphology,0.767,0.636,0.995,0.848,0.739,0.995
+K-means (extra) + morphology,0.760,0.637,0.995,0.853,0.750,0.995

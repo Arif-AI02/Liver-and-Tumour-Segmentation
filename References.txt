@@ -1,0 +1,29 @@
+References
+CT036-3-3-IPPR Group 14: Liver and Liver Tumour Segmentation and Classification on LiTS CT Slices with Classical Image Processing
+APA 7th edition. This is the same reference list as in the report.
+
+Bhatti, S. A., Khan, M., Ahmad, A., Anwar, M. S., Jamel, L., Mashraqi, A. M., & Alhalabi, W. (2026). A comprehensive review and algorithmic analysis of histogram-based contrast enhancement techniques for medical imaging. Computer Modeling in Engineering & Sciences, 146(3), 4. https://doi.org/10.32604/cmes.2026.074688
+
+Bilic, P., Christ, P., Li, H. B., Vorontsov, E., Ben-Cohen, A., Kaissis, G., Szeskin, A., Jacobs, C., Mamani, G. E. H., Chartrand, G., Lohöfer, F., Holch, J. W., Sommer, W., Hofmann, F., Hostettler, A., Lev-Cohain, N., Drozdzal, M., Amitai, M. M., Vivanti, R., ... Menze, B. (2023). The Liver Tumor Segmentation Benchmark (LiTS). Medical Image Analysis, 84, Article 102680. https://doi.org/10.1016/j.media.2022.102680
+
+Chen, Z., Yao, L., Liu, Y., Han, X., Gong, Z., Luo, J., Zhao, J., & Fang, G. (2024). Deep learning-aided 3D proxy-bridged region-growing framework for multi-organ segmentation. Scientific Reports, 14(1), Article 9784. https://doi.org/10.1038/s41598-024-60668-5
+
+Ghane, B., Karimian, A., Mostafapour, S., Gholamiankhak, F., Shojaerazavi, S., & Arabi, H. (2023). Quantitative analysis of image quality in low-dose computed tomography imaging for COVID-19 patients. Journal of Medical Signals and Sensors, 13(2), 118-128. https://doi.org/10.4103/jmss.jmss_173_21
+
+Gonzalez, R. C., & Woods, R. E. (2023). Digital image processing (4th ed.). Pearson.
+
+Gul, S., Khan, M. S., Hossain, M. S. A., Chowdhury, M. E. H., & Sumon, M. S. I. (2024). A comparative study of decoders for liver and tumor segmentation using a Self-ONN-based cascaded framework. Diagnostics, 14(23), Article 2761. https://doi.org/10.3390/diagnostics14232761
+
+Nair, R. R., & Ranganathan, S. S. (2024). Unified diffusion smoothing models for edge-preserving image denoising amidst Gaussian and mixed noise. Traitement du Signal, 41(2), 999-1007. https://doi.org/10.18280/ts.410240
+
+Niño, S. B., Bernardino, J., & Domingues, I. (2024). Algorithms for liver segmentation in computed tomography scans: A historical perspective. Sensors, 24(6), Article 1752. https://doi.org/10.3390/s24061752
+
+Patil, V. R., Vaidya, A. S., & Patil, M. S. (2025). Automated brain tumor classification on brain MRI images uses CNN feature extraction and machine learning techniques. Basrah Journal of Science, 43(3), 708-736. https://doi.org/10.29072/basjs.20250309
+
+Satpute, N., Gaikwad, N. B., Khare, S. K., Gómez-Luna, J., & Olivares, J. (2025). Explainable liver segmentation and volume assessment using parallel cropping. Applied Sciences, 15(14), Article 7807. https://doi.org/10.3390/app15147807
+
+Wei, D., Jiang, Y., Zhou, X., Wu, D., & Feng, X. (2024). A review of advancements and challenges in liver segmentation. Journal of Imaging, 10(8), Article 202. https://doi.org/10.3390/jimaging10080202
+
+Xu, Y., Quan, R., Xu, W., Huang, Y., Chen, X., & Liu, F. (2024). Advances in medical image segmentation: A comprehensive review of traditional, deep learning and hybrid approaches. Bioengineering, 11(10), Article 1034. https://doi.org/10.3390/bioengineering11101034
+
+Zossou, V.-B. S., Gnangnon, F. H. R., Biaou, O., de Vathaire, F., Allodji, R. S., & Ezin, E. C. (2024). Radiomics-based classification of tumor and healthy liver on computed tomography images. Cancers, 16(6), Article 1158. https://doi.org/10.3390/cancers16061158

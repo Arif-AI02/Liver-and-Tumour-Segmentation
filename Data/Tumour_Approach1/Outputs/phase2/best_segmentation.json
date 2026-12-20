@@ -1,0 +1,41 @@
+{
+  "input": "Median",
+  "liver": {
+    "lo": 120,
+    "t": 20,
+    "t_dark": 90
+  },
+  "method": "Adaptive thresholding",
+  "params": {
+    "block": 401,
+    "C": 6,
+    "weight": "gaussian"
+  },
+  "morphology": {
+    "r_open": 10,
+    "r_close": 8
+  },
+  "min_area": 30,
+  "other_methods": {
+    "Split and merge": {
+      "params": {
+        "k": 2.5,
+        "max_sd": 10,
+        "min_size": 4
+      },
+      "morphology": {
+        "r_open": 8,
+        "r_close": 2
+      }
+    },
+    "K-means (extra)": {
+      "params": {
+        "k": 2
+      },
+      "morphology": {
+        "r_open": 8,
+        "r_close": 6
+      }
+    }
+  }
+}

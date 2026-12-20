@@ -1,0 +1,12 @@
+{
+  "Bilateral": 13,
+  "Median": 9,
+  "Average": 7,
+  "Gamma": 0.5,
+  "Unsharp masking": 0.5,
+  "Laplacian": 0.25,
+  "HE": null,
+  "CLAHE": 1.0,
+  "Gaussian LPF": 80,
+  "Gaussian HPF": 15
+}

@@ -1,0 +1,33 @@
+method,parameter,value,train_cnr,train_psnr,chosen
+Bilateral,d,5,2.70,34.1,
+Bilateral,d,9,3.12,32.0,
+Bilateral,d,13,3.28,31.4,yes
+Median,k,3,2.70,29.3,
+Median,k,5,3.25,24.2,
+Median,k,7,3.54,21.9,
+Median,k,9,3.69,20.6,yes
+Average,k,3,2.83,26.5,
+Average,k,5,3.17,23.0,
+Average,k,7,3.18,21.4,yes
+Average,k,9,3.07,20.3,
+Gamma,gamma,0.5,2.12,19.0,yes
+Gamma,gamma,0.8,2.09,28.8,
+Gamma,gamma,1.5,1.94,23.2,
+Gamma,gamma,2.0,1.83,18.7,
+Unsharp masking,k,0.5,1.58,30.2,yes
+Unsharp masking,k,1.0,1.30,24.9,
+Unsharp masking,k,2.0,0.97,20.3,
+Laplacian,c,0.25,0.97,22.5,yes
+Laplacian,c,0.5,0.62,18.1,
+Laplacian,c,1.0,0.37,14.8,
+HE,-,-,2.09,26.2,yes
+CLAHE,clip_limit,1.0,1.62,28.4,yes
+CLAHE,clip_limit,2.0,1.35,24.6,
+CLAHE,clip_limit,4.0,1.12,22.3,
+Gaussian LPF,D0,40,2.85,19.5,
+Gaussian LPF,D0,60,3.16,21.0,
+Gaussian LPF,D0,80,3.25,22.2,yes
+Gaussian LPF,D0,120,3.16,24.3,
+Gaussian HPF,D0,15,1.69,27.3,yes
+Gaussian HPF,D0,30,1.61,28.6,
+Gaussian HPF,D0,60,1.58,30.5,

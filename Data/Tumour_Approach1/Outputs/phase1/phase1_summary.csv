@@ -1,0 +1,12 @@
+method,group,train_cnr,train_psnr,test_cnr,test_psnr
+Original,-,2.05,,2.21,
+Bilateral (d=13),Edge-preserving,3.28,31.42,3.34,30.38
+Median (k=9),Smoothing,3.69,20.63,3.82,21.49
+Average (k=7),Smoothing,3.18,21.36,3.50,22.25
+Gamma (gamma=0.5),Intensity transform,2.12,19.02,2.28,18.85
+Unsharp masking (k=0.5),Sharpening,1.58,30.19,1.70,30.07
+Laplacian (c=0.25),Sharpening,0.97,22.46,1.12,22.40
+HE,Histogram,2.09,26.19,2.06,25.54
+CLAHE (clip_limit=1.0),Histogram,1.62,28.36,1.75,28.55
+Gaussian LPF (D0=80),Frequency low pass,3.25,22.20,3.52,23.08
+Gaussian HPF (D0=15),Freq. high pass (HFE),1.69,27.33,1.77,27.41
