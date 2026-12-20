@@ -1,19 +1,68 @@
-# Liver and tumour segmentation on LiTS CT slices
+# Liver and tumour segmentation on abdominal CT
 
-IPPR Group 14 compared four classical image processing approaches for segmenting liver tissue and tumours in abdominal CT slices. The project includes a Tkinter prototype, five experiment notebooks and a shared module for extracting 16 shape, texture and intensity features.
+**IPPR Group 14** · Python 3.12 · OpenCV · scikit-image · scikit-learn · Tkinter
 
-## Contributors
+Compare four approaches to liver and tumour segmentation on CT slices from the LiTS benchmark. The desktop app shows how each method processes a scan, where its predicted outline differs from the reference, and how much the two masks overlap.
 
-| Contributor | Implementation |
-| --- | --- |
-| Hamza Hussein Roble | [Liver Approach 1](Algorithms/Liver_Approach1.py) |
-| Md Ariful Islam | [Liver Approach 2](Algorithms/Liver_Approach2.py) |
-| Muhammad Ghazi Alqubati | [Tumour Approach 1](Algorithms/Tumour_Approach1.py) |
-| Rakan Khalid A Alshaya | [Tumour Approach 2](Algorithms/Tumour_Approach2.py) |
+[Run the app](#run-the-app) · [Compare methods](#one-slice-three-masks) · [View results](#segmentation-results) · [Explore the code](#contributors-and-code)
 
-## Run the group prototype
+![Desktop app showing the original CT, Gaussian smoothing, liver outline, predicted mask and reference mask for case 10, slice 375](docs/images/lits-prototype.webp)
 
-The prepared project subset is included. No separate volume download or training step is needed for the prototype. Use Python 3.12 with Tkinter. In the project root, run the following commands in Windows PowerShell.
+*Case 10, slice 375. Liver Approach 2 scored **0.977 Dice** on this slice and averaged **0.961 Dice** across 10 test slices.*
+
+## One slice, three masks
+
+[Md Ariful Islam’s Liver Approach 2](Algorithms/Liver_Approach2.py) compares two ways of deciding which pixels belong to the liver. The images below use the same test slice as the app screenshot. Red traces the prediction and green traces the reference.
+
+| Multi-Otsu | Region Growing | Region Growing after cleanup |
+| :---: | :---: | :---: |
+| ![Multi-Otsu includes the liver and surrounding tissue](docs/images/multi-otsu.png) | ![Region Growing isolates the connected liver region](docs/images/region-growing.png) | ![Final liver outline closely follows the reference](docs/images/final.png) |
+| Dice 0.466 | Dice 0.942 | **Dice 0.977** |
+
+Multi-Otsu groups pixels by intensity. On this slice, it also picks up tissue far from the liver. Region Growing starts at an automatically selected point and follows connected pixels with similar intensity. This removes much of the extra tissue. The remaining improvement comes from cleaning up the mask.
+
+<details>
+<summary>How Liver Approach 2 selects and refines the mask</summary>
+
+1. **Enhance the CT slice.** Among six filters, a 5 × 5 Gaussian kernel gave the highest contrast-to-noise ratio (1.20) while meeting the 28 dB image fidelity threshold. Its peak signal-to-noise ratio was 28.72 dB.
+2. **Find a seed.** The detector looks for a uniform region and selects a point away from its boundary. The seed fell inside the reference liver mask on all 40 training slices.
+3. **Grow the region.** The algorithm selects connected pixels within ±10 intensity levels of the local reference value.
+4. **Clean the mask.** A 3 × 3 opening removes small regions. The algorithm keeps the largest connected component, applies a 25 × 25 closing and fills holes.
+
+[Explore the parameter comparisons and experiments](Notebooks/Liver_Approach2.ipynb)
+
+</details>
+
+## Segmentation results
+
+The table reports mean overlap for Liver Approach 2. Dice and intersection over union (IoU) both reach 1 when the prediction matches the reference exactly.
+
+| Method | Evaluation set | Mean Dice | Mean IoU |
+| --- | --- | ---: | ---: |
+| Multi-Otsu | 40 training slices | 0.615 | 0.458 |
+| Region Growing | 40 training slices | 0.909 | 0.836 |
+| Region Growing after cleanup | 40 training slices | 0.947 | 0.900 |
+| Region Growing with Watershed after cleanup | 10 test slices | 0.929 | 0.868 |
+| **Region Growing after cleanup** | **10 test slices** | **0.961** | **0.925** |
+
+Adding Watershed improved the training Dice before cleanup. Once both methods used the same cleanup steps, Region Growing alone scored higher on the test slices. All 10 final masks scored at least 0.75 Dice.
+
+**What the classifier measures.** The app uses Extra Trees to classify a mask using 16 shape, texture and intensity features. The 99% in the screenshot is the model’s probability for the liver class. Dice measures segmentation quality. The classification experiment used synthetic all-zero records for the empty class, which limits what its scores say about real negative scans.
+
+[Group classification notebook](Notebooks/Group_Classification.ipynb) · [Classifier scores](Data/classification_results.csv) · [Feature extraction](Algorithms/group_features.py)
+
+## Run the app
+
+Use **Python 3.12** with Tkinter and a desktop display. The repository includes prepared slices, masks and a trained group classifier. The requirements pin scikit-learn to 1.10.0 to match the saved model. Load the model only from a source you trust.
+
+Clone the repository or extract the downloaded ZIP and open the folder containing `app.py`.
+
+```bash
+git clone https://github.com/Arif-AI02/Liver-and-Tumour-Segmentation.git
+cd Liver-and-Tumour-Segmentation
+```
+
+### Windows PowerShell
 
 ```powershell
 python -m venv .venv
@@ -21,42 +70,37 @@ python -m venv .venv
 .\.venv\Scripts\python.exe app.py
 ```
 
-If Python is missing from PATH, use the full path to your Python 3.12 executable for the first command. On Linux or macOS use `python3.12` and `.venv/bin/python` instead.
+### macOS and Linux
 
-Choose a contributor and a test slice. Select **Load**, **Enhance**, **Segment** and **Ground truth**. Red outlines show predictions and green outlines show reference masks.
-
-- `Data/` contains the prepared slices and masks, feature files, results and group classifier. Use the pinned scikit-learn version for compatibility. Only load model files from a trusted source.
-- `Test_images/` contains 40 PNG previews. The application reads the prepared arrays in Data.
-- `Notebooks/` contains the original notebooks with saved results. To repeat the experiments, launch Jupyter in the same environment and run the four individual notebooks before Group_Classification.ipynb. Rerunning may replace saved results and model files.
-
-See [the original setup notes](README.txt) for details.
-
-## Try the synthetic demo
-
-With Python 3.12 in a fresh virtual environment, run these commands from the repository root.
-
-```sh
-python -m pip install numpy opencv-python pandas scipy scikit-image
-python demo.py
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python app.py
 ```
 
-Open `synthetic_demo.png` to see the input, filtered image and mask from left to right. This checks that Liver Approach 2 runs on a simple ellipse. It does not measure performance on CT scans.
+### Reproduce the screenshot
 
-## Liver Approach 2 results
+1. Select **Md Ariful Islam** and choose **case_10_slice_375**.
+2. Click **Load**, then **Enhance** to see the effect of Gaussian smoothing.
+3. Click **Segment**, then **Ground truth**. Compare the two masks and look for a liver Dice score of approximately **0.977**.
 
-Md Ariful Islam compared six enhancement methods and selected 5 × 5 Gaussian smoothing. Region Growing used an automatic seed and an intensity tolerance of ±10. Mask cleanup included a 3 × 3 opening, largest component selection, a 25 × 25 closing and hole filling.
+For a quick check without CT data, run [demo.py](demo.py) with the same environment. It saves an artificial ellipse, filtered image and mask in `synthetic_demo.png`.
 
-| Method | Slices | Mean Dice | Mean IoU |
-| --- | --- | ---: | ---: |
-| Multi-Otsu before cleanup | 40 training | 0.615 | 0.458 |
-| Region Growing before cleanup | 40 training | 0.909 | 0.836 |
-| Region Growing after cleanup | 40 training | 0.947 | 0.900 |
-| Region Growing after cleanup | 10 test | 0.961 | 0.925 |
+## Contributors and code
 
-These are the original [notebook](Notebooks/Liver_Approach2.ipynb) results on a small subset. They describe mask overlap. The separate classification experiment used synthetic zero-valued negative records, limiting conclusions about real negative scans. This is an educational project with no clinical validation.
+| Contributor | Approach | Implementation | Experiments |
+| --- | --- | --- | --- |
+| Hamza Hussein Roble | Liver 1 | [Python](Algorithms/Liver_Approach1.py) | [Notebook](Notebooks/Liver_Approach1.ipynb) |
+| Md Ariful Islam | Liver 2 | [Python](Algorithms/Liver_Approach2.py) | [Notebook](Notebooks/Liver_Approach2.ipynb) |
+| Muhammad Ghazi Alqubati | Tumour 1 | [Python](Algorithms/Tumour_Approach1.py) | [Notebook](Notebooks/Tumour_Approach1.ipynb) |
+| Rakan Khalid A Alshaya | Tumour 2 | [Python](Algorithms/Tumour_Approach2.py) | [Notebook](Notebooks/Tumour_Approach2.ipynb) |
 
-## Data and references
+The [desktop app](app.py) reads prepared arrays from [Data](Data/). The [test image gallery](Test_images/) contains 40 PNG previews. To repeat the experiments, run the four individual notebooks before the group classification notebook. Rerunning them can overwrite feature files, results and the saved model.
 
-See the [LiTS challenge](https://competitions.codalab.org/competitions/17094), [Bilic et al. (2023)](https://doi.org/10.1016/j.media.2022.102680) and [project bibliography](References.txt). Follow the terms of your dataset source. 
+## Data and limitations
 
-Group 14 selected two-dimensional slices from the LiTS CT volumes, prepared arrays and reference masks, and generated image previews and experimental outputs. This repository contains the project subset, not the entire LiTS benchmark. Credit for the original imaging data and annotations belongs to the LiTS contributors. The original dataset terms and any applicable permissions continue to apply. No separate software licence is granted here.
+Group 14 prepared a subset of two-dimensional slices and masks from the [LiTS challenge](https://competitions.codalab.org/competitions/17094). The results above describe that subset. The project has no clinical validation and is intended for education and research.
+
+Credit for the original scans and annotations belongs to the LiTS contributors. Follow the applicable dataset terms and permissions when reusing these materials.
+
+Bilic et al. (2023). [The Liver Tumor Segmentation Benchmark (LiTS)](https://doi.org/10.1016/j.media.2022.102680). *Medical Image Analysis*, 84, 102680. [Full bibliography](References.txt)
